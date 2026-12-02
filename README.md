@@ -18,7 +18,7 @@ Vectors: syntax, using vectors with functions (input and output)
 ### Week 6 
 Text Files: inputs and outputs; exercises with vectors and text files
 
-## Week 7 and 8 Coursework
+### Week 7 and 8 Coursework
 sudoku task
 wordsearch
 
