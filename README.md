@@ -16,9 +16,10 @@ Functions: Passing by copy and Passing by reference; Early return
 Vectors: syntax, using vectors with functions (input and output)
 
 ### Week 6 
-Text Files: inputs and outputs; exercises with vectors and text files
+Text Files: inputs and outputs; exercises with vectors and text files\
+Vectors and Matrices
 
 ### Week 7 and 8 Coursework
-sudoku task
+sudoku task\
 wordsearch
 
